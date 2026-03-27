@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/wangyao/Documents/CStudyProjects/paho.mqtt.c/build-android/cmake_install.cmake",
+		"/Users/wangyao/Documents/CStudyProjects/paho.mqtt.c/build-android/src/cmake_install.cmake",
+		"/Users/wangyao/Documents/CStudyProjects/paho.mqtt.c/build-android/test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

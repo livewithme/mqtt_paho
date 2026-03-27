@@ -172,7 +172,9 @@ void getopts(int argc, char** argv)
 #define LOGA_INFO 2
 #include <stdarg.h>
 #include <time.h>
-#include <sys/timeb.h>
+#if defined(_WIN32) || defined(_WINDOWS)
+  #include <sys/timeb.h>
+#endif 
 void MyLog(int LOGA_level, char* format, ...)
 {
 	static char msg_buf[256];
